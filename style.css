@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff2f2;
+    font-family: "微软雅黑",sans-serif;
+}
+.container{
+    width: 92%;
+    max-width: 480px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 0 15px #ffd2d2;
+}
+.title{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #e63946;
+    margin-bottom: 25px;
+}
+.menu-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.menu-btn{
+    padding: 13px 0;
+    border: none;
+    border-radius: 12px;
+    background: #e63946;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+.menu-btn:hover{
+    background: #c1121f;
+}
+.show-box{
+    min-height: 200px;
+    background: #fff5f5;
+    border-radius: 12px;
+    padding: 18px;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    white-space: pre-wrap;
+    color: #333;
+}
+.input-line{
+    display: flex;
+    gap: 12px;
+}
+#inputVal{
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ffc8c8;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+.submit-btn{
+    padding: 13px 22px;
+    border: none;
+    border-radius: 12px;
+    background: #f77f00;
+    color: #fff;
+    cursor: pointer;
+}
+.submit-btn:hover{
+    background: #e06c00;
+}

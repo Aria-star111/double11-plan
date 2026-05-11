@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>双十一抢宝计划系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title">双十一抢宝计划系统</div>
+
+        <div class="menu-box">
+            <button class="menu-btn" onclick="addPromo()">录入促销商品</button>
+            <button class="menu-btn" onclick="searchPromo()">查询促销商品</button>
+            <button class="menu-btn" onclick="addBuy()">录入待购商品</button>
+            <button class="menu-btn" onclick="showBuyList()">查看待购清单</button>
+            <button class="menu-btn" onclick="showTodayGoods()">今日抢购商品</button>
+            <button class="menu-btn" onclick="setRemind()">设置抢购提醒</button>
+        </div>
+
+        <div class="show-box" id="showBox">
+            欢迎使用双十一抢宝系统<br>点击下方功能开始操作
+        </div>
+
+        <div class="input-line">
+            <input type="text" id="inputVal" placeholder="输入内容/查询关键词">
+            <button class="submit-btn" onclick="confirmBtn()">确认提交</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
